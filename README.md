@@ -2,7 +2,7 @@
 
 The script formats an HTML file by adding indentation to show the nesting and hierarchy of HTML tags.
 
-###Example
+### Example
 
 - **Input:** 
 ```html
